@@ -15,6 +15,13 @@ PRODUCT_COPY_FILES += \
     vendor/asus/AI2201/proprietary/system/etc/videoeditor/Happy.mfim:$(TARGET_COPY_OUT_SYSTEM)/etc/videoeditor/Happy.mfim \
     vendor/asus/AI2201/proprietary/system/etc/videoeditor/Lively.mfim:$(TARGET_COPY_OUT_SYSTEM)/etc/videoeditor/Lively.mfim \
     vendor/asus/AI2201/proprietary/system/etc/videoeditor/Soothing.mfim:$(TARGET_COPY_OUT_SYSTEM)/etc/videoeditor/Soothing.mfim \
+    vendor/asus/AI2201/proprietary/system/priv-app/AsusCamera/lib/arm64/libxditk_DIT_Manager.so:$(TARGET_COPY_OUT_SYSTEM)/priv-app/AsusCamera/lib/arm64/libxditk_DIT_Manager.so \
+    vendor/asus/AI2201/proprietary/system/priv-app/AsusCamera/lib/arm64/libxditk_ISP.so:$(TARGET_COPY_OUT_SYSTEM)/priv-app/AsusCamera/lib/arm64/libxditk_ISP.so \
+    vendor/asus/AI2201/proprietary/system/priv-app/AsusCamera/lib/arm64/libxditk_LightArt.so:$(TARGET_COPY_OUT_SYSTEM)/priv-app/AsusCamera/lib/arm64/libxditk_LightArt.so \
+    vendor/asus/AI2201/proprietary/system/priv-app/AsusCamera/lib/arm64/libxditk_arch.so:$(TARGET_COPY_OUT_SYSTEM)/priv-app/AsusCamera/lib/arm64/libxditk_arch.so \
+    vendor/asus/AI2201/proprietary/system/priv-app/AsusCamera/lib/arm64/libxditk_ditArchLIB.so:$(TARGET_COPY_OUT_SYSTEM)/priv-app/AsusCamera/lib/arm64/libxditk_ditArchLIB.so \
+    vendor/asus/AI2201/proprietary/system/priv-app/AsusCamera/lib/arm64/libxditk_ditBSP.so:$(TARGET_COPY_OUT_SYSTEM)/priv-app/AsusCamera/lib/arm64/libxditk_ditBSP.so \
+    vendor/asus/AI2201/proprietary/system/priv-app/AsusCamera/lib/arm64/libxditk_ditBSP_JNI.so:$(TARGET_COPY_OUT_SYSTEM)/priv-app/AsusCamera/lib/arm64/libxditk_ditBSP_JNI.so \
     vendor/asus/AI2201/proprietary/system_ext/etc/cdma_call_conf.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/cdma_call_conf.xml \
     vendor/asus/AI2201/proprietary/system_ext/etc/dpm/dpm.conf:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/dpm/dpm.conf \
     vendor/asus/AI2201/proprietary/system_ext/etc/init/dpmd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/dpmd.rc \
@@ -34,13 +41,6 @@ PRODUCT_COPY_FILES += \
     vendor/asus/AI2201/proprietary/system_ext/etc/sysconfig/qti_whitelist_system_ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_whitelist_system_ext.xml
 
 PRODUCT_PACKAGES += \
-    libxditk_DIT_Manager_system \
-    libxditk_ISP_system \
-    libxditk_LightArt_system \
-    libxditk_arch_system \
-    libxditk_ditArchLIB_system \
-    libxditk_ditBSP_system \
-    libxditk_ditBSP_JNI_system \
     libarcsoft_bokehplus_image_rear \
     libarcsoft_high_dynamic_range_v5 \
     libarcsoft_low_light_shot \
