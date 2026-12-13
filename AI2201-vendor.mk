@@ -34,6 +34,13 @@ PRODUCT_COPY_FILES += \
     vendor/asus/AI2201/proprietary/system_ext/etc/sysconfig/qti_whitelist_system_ext.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_whitelist_system_ext.xml
 
 PRODUCT_PACKAGES += \
+    libxditk_DIT_Manager_system \
+    libxditk_ISP_system \
+    libxditk_LightArt_system \
+    libxditk_arch_system \
+    libxditk_ditArchLIB_system \
+    libxditk_ditBSP_system \
+    libxditk_ditBSP_JNI_system \
     libarcsoft_bokehplus_image_rear \
     libarcsoft_high_dynamic_range_v5 \
     libarcsoft_low_light_shot \
